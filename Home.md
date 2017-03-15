@@ -7,3 +7,4 @@ Pour générer une carte de zones géographiques coloriées (communes,...) ([Car
 ## Outils utiles
 
 - [ConvertCSV](http://www.convertcsv.com/csv-to-geojson.htm) (en ligne) : transforme un fichier CSV en GeoJSON
+- [Mapsmarker.com](https://mapicons.mapsmarker.com/category/markers/) (en ligne) : icônes de marqueurs géographiques gratuite, avec générateur d'icônes colorées
