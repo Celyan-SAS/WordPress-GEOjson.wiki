@@ -18,6 +18,18 @@ Le plugin **WordPress-GeoJSON** sert à afficher des cartes de géolocalisations
 
 Les shortcodes sont compatibles avec le plugin [Shortcodes Ultimate](https://srd.wordpress.org/plugins/shortcodes-ultimate/)
 
+## Clé Google-maps
+
+Une clé d'API est nécessaire pour utiliser les API Google-maps (et notamment le géocodage ou l'affichage de cartes). Cette clé se déclare (gratuitement au départ) dans la [Google Developers Console](https://console.developers.google.com/apis/).
+
+Le plugin essaye pour l'instant de récupérer cette clé dans un champ d'option ACF nommé `google_maps_key`.
+
+Code : 
+~~~
+if( function_exists( 'get_field' ) && $google_maps_key = get_field( 'google_maps_key', 'option' ) )
+			$key = '&key=' . $google_maps_key;
+~~~
+
 ## Outils utiles
 
 - [ConvertCSV](http://www.convertcsv.com/csv-to-geojson.htm) (en ligne) : transforme un fichier CSV en GeoJSON
