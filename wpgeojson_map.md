@@ -7,9 +7,9 @@ Ce shortcode permet d'afficher une carte géographique dans une contenu WordPres
 - `selection="all*|<possibilités complexes à documenter plus tard>"` - permet de restreindre les points affichés à une certaine sélection (filtrage)
 - `file="<url>"` - pour charger un fichier de données GeoJSON à superposer à la carte
 - `height="250*|<nb pixels>"` - hauteur de la carte en pixels
-- `marker_icon="<url>"`
+- `marker_icon="none*|<url>"`
 - `popup_fields="field1,field2,field3,..."` - liste de champs de données à récupérer et afficher dans la bulle d'info, séparés par des virgules
-- `field_names="nom1,nom2,nom3,..."` - noms des champs à afficher dans la bulle d'info
+- `field_names="no*|yes"` - afficher ou pas les noms des champs dans la bulle d'info
 - `load_points="yes*|no"` - faut-il essayer de charger dynamiquement (en ajax) une liste de points à afficher sur la carte?
 
 * = valeur par défaut si rien n'est indiqué
