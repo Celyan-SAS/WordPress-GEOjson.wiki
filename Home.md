@@ -8,7 +8,7 @@ Le plugin WordPress-GeoJSON sert à afficher des cartes de géolocalisations de 
 
 ## Shorcodes disponibles
 
-- [`[wpgeojson_map]`](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki/wpgeojson_map): pour afficher une carte (format Google Map ou OpenStreetMap sous Leaflet)
+- *[`[wpgeojson_map]`](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki/Shortcode-%5Bwpgeojson_map%5D):* pour afficher une carte (format Google Map ou OpenStreetMap sous Leaflet)
 - `[wpgeojson_list]`: pour afficher une liste de données associées à la carte (typiquement la liste des boutiques géolocalisés sur la carte) - la liste est dynamisue, reliée aux déplacements et zooms sur la carte.
 - `[wpgeojson_table]`: pour afficher un tableau de données extraites d'un fichier GeoJSON (résultats électoraux,...)
 - `[wpgeojson_choropleth]`: pour afficher des contrôles permettant de colorier dynamiquement des zones de la carte en fonction de données numériques (Carte [choroplèthe](https://fr.wikipedia.org/wiki/Carte_choropl%C3%A8the)) 
