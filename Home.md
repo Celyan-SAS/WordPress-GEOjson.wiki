@@ -22,3 +22,4 @@ Les shortcodes sont compatibles avec le plugin [Shortcodes Ultimate](https://srd
 
 - [ConvertCSV](http://www.convertcsv.com/csv-to-geojson.htm) (en ligne) : transforme un fichier CSV en GeoJSON
 - [Mapsmarker.com](https://mapicons.mapsmarker.com/category/markers/) (en ligne) : icônes de marqueurs géographiques gratuite, avec générateur d'icônes colorées
+- [Voir aussi ici](https://github.com/Celyan-SAS/Documentation-interne-Celyan/blob/master/guide-geodata.md) (documentation interne Celyan, non accessible au public)
