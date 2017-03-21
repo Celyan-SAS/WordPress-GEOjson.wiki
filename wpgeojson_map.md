@@ -6,7 +6,7 @@ Ce shortcode permet d'afficher une carte géographique dans une contenu WordPres
 - `post_type="post*|<custom post_type name>"` - si un CPT est spécifié et que le paramètre `load_points` est "yes", une requête sera automatiquement générée pour afficher des points géographiques issus de données associées à ce CPT
 - `selection="all*|<possibilités complexes à documenter plus tard>"` - permet de restreindre les points affichés à une certaine sélection (filtrage)
 - `file="<url>"` - pour charger un fichier de données GeoJSON à superposer à la carte
-- `height="<nb pixels>"` - hauteur de la carte en pixels
+- `height="250*|<nb pixels>"` - hauteur de la carte en pixels
 - `marker_icon="<url>"`
 - `popup_fields="field1,field2,field3,..."` - liste de champs de données à récupérer et afficher dans la bulle d'info, séparés par des virgules
 - `field_names="nom1,nom2,nom3,..."` - noms des champs à afficher dans la bulle d'info
