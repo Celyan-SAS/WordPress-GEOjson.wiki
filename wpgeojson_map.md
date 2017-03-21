@@ -3,7 +3,7 @@ Ce shortcode permet d'afficher une carte géographique dans une contenu WordPres
 ## Attributs
 
 - `map_type="leaflet*|openlayers|google-maps"` - définit l'API cartographique à utiliser pour afficher la carte; voir: [leaflet](http://leafletjs.com/), [openlayers](https://openlayers.org/), [google-maps](https://developers.google.com/maps/?hl=fr)
-- `post_type="post*|<custom post_type name>"` - si un CPT est spécifié, une requête sera automatiquement générée pour afficher des points géographiques issues de données acssociées à ce CPT
+- `post_type="post*|<custom post_type name>"` - si un CPT est spécifié et que le paramètre `load_points` est "yes", une requête sera automatiquement générée pour afficher des points géographiques issus de données associées à ce CPT
 - `selection="<possibilités complexes à documenter plus tard>"` - TODO
 - `file="<url>"` - pour charger un fichier de données GeoJSON à superposer à la carte
 - `height="<nb pixels>"` - hauteur de la carte en pixels
