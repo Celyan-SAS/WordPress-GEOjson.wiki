@@ -1,8 +1,20 @@
-Welcome to the WordPress-GEOjson wiki!
+Le plugin WordPress-GeoJSON sert à afficher des cartes de géolocalisations de données dans un environnement WordPress
 
-Pour générer une carte de points avec des épingles ([exemple](https://94.citoyens.com/2017/les-val-de-marnais-a-bercy-pour-sauver-leurs-bureaux-de-poste,15-03-2017.html))
+- Pour générer une carte de points avec des épingles ([exemple](https://94.citoyens.com/2017/les-val-de-marnais-a-bercy-pour-sauver-leurs-bureaux-de-poste,15-03-2017.html))
 
-Pour générer une carte de zones géographiques coloriées (communes,...) ([Carte choroplèthe](https://fr.wikipedia.org/wiki/Carte_choropl%C3%A8the)) ([exemple](https://94.citoyens.com/2017/resultats-du-2eme-tour-des-primaires-ps-en-val-de-marne,29-01-2017.html))
+- Pour générer une carte de zones géographiques coloriées (communes,...) ([Carte choroplèthe](https://fr.wikipedia.org/wiki/Carte_choropl%C3%A8the)) ([exemple](https://94.citoyens.com/2017/resultats-du-2eme-tour-des-primaires-ps-en-val-de-marne,29-01-2017.html))
+
+- Pour afficher des cartes dynamiques en fonction de données stockées dans des champs personnalisés WordPress (et notamment des champs au format ACF) ([exemple](http://www.lunettes-originales.fr/opticien/))
+
+## Shorcodes disponibles
+
+- `[wpgeojson_map]`: pour afficher une carte (format Google Map ou OpenStreetMap sous Leaflet)
+- `[wpgeojson_list]`: pour afficher une liste de données associées à la carte (typiquement la liste des boutiques géolocalisés sur la carte) - la liste est dynamisue, reliée aux déplacements et zooms sur la carte.
+- `[wpgeojson_table]`: pour afficher un tableau de données extraites d'un fichier GeoJSON (résultats électoraux,...)
+- `[wpgeojson_choropleth]`: pour afficher des contrôles permettant de colorier dynamiquement des zones de la carte en fonction de données numériques (Carte [choroplèthe](https://fr.wikipedia.org/wiki/Carte_choropl%C3%A8the)) 
+- `[wpgeojson_locateme]`: pour afficher un bouton "Localisez-moi" (ne fonctionne plus que sur des sites avec https) - ce bouton centre automatiquement la carte et les données affichées autour de la position géographique du visiteur.
+
+Les shortcodes sont compatibles avec le plugin [Shortcodes Ultimate](https://srd.wordpress.org/plugins/shortcodes-ultimate/)
 
 ## Outils utiles
 
