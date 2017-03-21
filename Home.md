@@ -4,7 +4,7 @@ Le plugin WordPress-GeoJSON sert à afficher des cartes de géolocalisations de 
 
 - Pour générer une carte de zones géographiques coloriées (communes,...) ([Carte choroplèthe](https://fr.wikipedia.org/wiki/Carte_choropl%C3%A8the)) ([exemple](https://94.citoyens.com/2017/resultats-du-2eme-tour-des-primaires-ps-en-val-de-marne,29-01-2017.html))
 
-- Pour afficher des cartes dynamiques en fonction de données stockées dans des champs personnalisés WordPress (et notamment des champs au format ACF) ([exemple](http://www.lunettes-originales.fr/opticien/))
+- Pour afficher des cartes dynamiques en fonction de données stockées dans des champs personnalisés WordPress (et notamment des champs au format [ACF](https://www.advancedcustomfields.com/)) ([exemple](http://www.lunettes-originales.fr/opticien/))
 
 ## Shorcodes disponibles
 
