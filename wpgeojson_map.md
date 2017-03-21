@@ -2,6 +2,8 @@ Ce shortcode permet d'afficher une carte géographique dans une contenu WordPres
 
 ## Attributs
 
+### Attributs officiels, documentés et réglables via Shortcodes Ultimate
+
 - `map_type="leaflet*|openlayers|google-maps"` - définit l'API cartographique à utiliser pour afficher la carte; voir: [leaflet](http://leafletjs.com/), [openlayers](https://openlayers.org/), [google-maps](https://developers.google.com/maps/?hl=fr)
 - `post_type="post*|<custom post_type name>"` - si un CPT est spécifié et que le paramètre `load_points` est "yes", une requête sera automatiquement générée pour afficher des points géographiques issus de données associées à ce CPT
 - `selection="all*|<possibilités complexes à documenter plus tard>"` - permet de restreindre les points affichés à une certaine sélection (filtrage)
@@ -13,3 +15,16 @@ Ce shortcode permet d'afficher une carte géographique dans une contenu WordPres
 - `load_points="yes*|no"` - faut-il essayer de charger dynamiquement (en ajax) une liste de points à afficher sur la carte?
 
 * = valeur par défaut si rien n'est indiqué
+
+### Attributs "non officiels"
+(ne fonctionnent qu'avec certaines cartes utilisant une API ou l'autre)
+
+- `more_text="<text>"`
+- `gray_if_no="<field_name>"` - pour les cartes de zones géographiques (communes,...) indique qu'il faut appliquer la couleur grise si une certaine donnée n'est pas présente (résultat électoral,...)
+- `marker_icon_2="<url>"`
+- `marker_icon_3="<url>"`
+- `marker_icon_4="<url>"`
+- `big_cluster_icon="<url>"` - ne fonctionne que pour les cartes Google-maps avec clustering
+- `medium_cluster_icon="<url>"` - ne fonctionne que pour les cartes Google-maps avec clustering
+- `small_cluster_icon="<url>"` - ne fonctionne que pour les cartes Google-maps avec clustering
+
