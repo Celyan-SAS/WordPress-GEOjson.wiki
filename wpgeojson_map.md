@@ -1,0 +1,13 @@
+Ce shortcode permet d'afficher une carte géographique dans une contenu WordPress.
+
+## Attributs
+
+- `map_type="leaflet*|openlayers|google-maps"` - définit l'API cartographique à utiliser pour afficher la carte; voir: leaflet, openlayers, google-maps
+- `post_type="post*|<custom post_type name>"` - si un CPT est spécifié, une requête sera automatiquement générée pour afficher des points géographiques issues de données acssociées à ce CPT
+- `selection="<possibilités complexes à documenter plus tard>"` - TODO
+- `file="<url>"` - pour charger un fichier de données GeoJSON à superposer à la carte
+- `height="<nb pixels>"` - hauteur de la carte en pixels
+- `marker_icon="<url>"`
+- `popup_fields="field1,field2,field3,..."` - liste de champs de données à récupérer et afficher dans la bulle d'info, séparés par des virgules
+- `field_names="nom1,nom2,nom3,..."` - noms des champs à afficher dans la bulle d'info
+- `load_points="yes*|no"` - faut-il essayer de charger dynamiquement (en ajax) une liste de points à afficher sur la carte?
