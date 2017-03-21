@@ -1,4 +1,6 @@
-Le plugin WordPress-GeoJSON sert à afficher des cartes de géolocalisations de données dans un environnement WordPress
+## Présentation
+
+Le plugin **WordPress-GeoJSON** sert à afficher des cartes de géolocalisations de données dans un environnement WordPress
 
 - Pour générer une carte de points avec des épingles ([exemple](https://94.citoyens.com/2017/les-val-de-marnais-a-bercy-pour-sauver-leurs-bureaux-de-poste,15-03-2017.html))
 
