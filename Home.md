@@ -8,6 +8,8 @@ Le plugin **WordPress-GeoJSON** sert à afficher des cartes de géolocalisations
 
 - Pour afficher des cartes dynamiques en fonction de données stockées dans des champs personnalisés WordPress (et notamment des champs au format [ACF](https://www.advancedcustomfields.com/)) ([exemple](http://www.lunettes-originales.fr/opticien/))
 
+Ce plugin open-source (licence GNU) a été développé par l'équipe de développement WordPress de [Celyan SAS](http://www.celyan.com/) pour utilisation sur divers site dont le site d'information locale [94 Citoyens](https://94.citoyens.com/).
+
 ## Comment créer des cartes ?
 
 Plusieurs possibilités pour générer des données géographiques exploitables sur des cartes que ce plugin permet d'incruster dans des contenus WordPress:
