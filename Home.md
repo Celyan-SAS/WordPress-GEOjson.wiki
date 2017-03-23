@@ -42,7 +42,7 @@ Plusieurs possibilités pour générer des données géographiques exploitables:
 
 - Fusionner des données par villes ou par code postal avec les contours des communes (documentation à venir)
 
-- Générer une carte avec [l'outil uMap d'OpenStreetMap](https://umap.openstreetmap.fr/fr/)
+- Générer une carte avec [l'outil uMap d'OpenStreetMap](https://umap.openstreetmap.fr/fr/), puis exporter les données au format GeoJSON. Il suffit ensuite de demander leur affichage sur une carte via le shortcode `[wpgeojson_map file="<url>"]` documenté ci-dessus, et tout fonctionnera tout seul.
 
 ## Outils utiles
 
