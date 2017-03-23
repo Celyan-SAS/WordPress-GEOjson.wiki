@@ -1,6 +1,6 @@
 ## Présentation
 
-Le plugin **WordPress-GeoJSON** sert à afficher des cartes de géolocalisations de données dans un environnement WordPress
+Le plugin **WordPress-GeoJSON** sert à afficher des cartes de géolocalisations de données dans un environnement WordPress. Il permet d'incruster une carte dans n'importe quel article ou page d'un site WordPress.
 
 - Pour générer une carte de points avec des épingles ([exemple](https://94.citoyens.com/2017/les-val-de-marnais-a-bercy-pour-sauver-leurs-bureaux-de-poste,15-03-2017.html))
 
@@ -8,21 +8,11 @@ Le plugin **WordPress-GeoJSON** sert à afficher des cartes de géolocalisations
 
 - Pour afficher des cartes dynamiques en fonction de données stockées dans des champs personnalisés WordPress (et notamment des champs au format [ACF](https://www.advancedcustomfields.com/)) ([exemple](http://www.lunettes-originales.fr/opticien/))
 
-## Shortcodes disponibles
-
-- **[`[wpgeojson_map]`](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki/Shortcode-%5Bwpgeojson_map%5D):** pour afficher une carte (format Google Map ou OpenStreetMap sous Leaflet)
-- **[`[wpgeojson_list]`](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki/Shortcode-%5Bwpgeojson_list%5D):** pour afficher une liste de données associées à la carte (typiquement la liste des boutiques géolocalisés sur la carte) - la liste est dynamique, reliée aux déplacements et zooms sur la carte.
-- `[wpgeojson_table]`: pour afficher un tableau de données extraites d'un fichier GeoJSON (résultats électoraux,...)
-- `[wpgeojson_choropleth]`: pour afficher des contrôles permettant de colorier dynamiquement des zones de la carte en fonction de données numériques (Carte [choroplèthe](https://fr.wikipedia.org/wiki/Carte_choropl%C3%A8the)) 
-- `[wpgeojson_locateme]`: pour afficher un bouton "Localisez-moi" (ne fonctionne plus que sur des sites avec https) - ce bouton centre automatiquement la carte et les données affichées autour de la position géographique du visiteur.
-
-Les shortcodes sont compatibles avec le plugin [Shortcodes Ultimate](https://srd.wordpress.org/plugins/shortcodes-ultimate/)
-
 ## Comment créer des cartes ?
 
-Plusieurs possibilités pour générer des données géographiques exploitables:
+Plusieurs possibilités pour générer des données géographiques exploitables sur des cartes que ce plugin permet d'incruster dans des contenus WordPress:
 
-- Récupérer des fichiers au [format GeoJSON](https://fr.wikipedia.org/wiki/GeoJSON): dans ce cas il suffit ensuite de demander leur affichage sur une carte via le shortcode `[wpgeojson_map file="<url>"]` documenté ci-dessus, et tout fonctionnera tout seul. 
+- Récupérer des fichiers au [format GeoJSON](https://fr.wikipedia.org/wiki/GeoJSON): dans ce cas il suffit ensuite de demander leur affichage sur une carte via le shortcode `[wpgeojson_map file="<url>"]` documenté ci-dessous, et tout fonctionnera tout seul. 
 
 - Récupérer des données déjà géocodées au format Excel ou CSV : il suffit alors de les enregistrer en CSV puis de les convertir en GeoJSON avec l'outil en ligne [ConvertCSV](http://www.convertcsv.com/csv-to-geojson.htm). Voir un [guide par étapes ici](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki/Pour-les-journalistes) (dans ce cas on démarre directement à l'étape 8).
 
@@ -33,6 +23,16 @@ Plusieurs possibilités pour générer des données géographiques exploitables:
 - Générer une carte avec [l'outil uMap d'OpenStreetMap](https://umap.openstreetmap.fr/fr/), puis exporter les données au format GeoJSON. Il suffit ensuite de demander leur affichage sur une carte via le shortcode `[wpgeojson_map file="<url>"]` documenté ci-dessus, et tout fonctionnera tout seul.
 
 - [Guide de formatage des données, étape par étape, pour les journalistes](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki/Pour-les-journalistes).
+
+## Shortcodes disponibles
+
+- **[`[wpgeojson_map]`](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki/Shortcode-%5Bwpgeojson_map%5D):** pour afficher une carte (format Google Map ou OpenStreetMap sous Leaflet)
+- **[`[wpgeojson_list]`](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki/Shortcode-%5Bwpgeojson_list%5D):** pour afficher une liste de données associées à la carte (typiquement la liste des boutiques géolocalisés sur la carte) - la liste est dynamique, reliée aux déplacements et zooms sur la carte.
+- `[wpgeojson_table]`: pour afficher un tableau de données extraites d'un fichier GeoJSON (résultats électoraux,...)
+- `[wpgeojson_choropleth]`: pour afficher des contrôles permettant de colorier dynamiquement des zones de la carte en fonction de données numériques (Carte [choroplèthe](https://fr.wikipedia.org/wiki/Carte_choropl%C3%A8the)) 
+- `[wpgeojson_locateme]`: pour afficher un bouton "Localisez-moi" (ne fonctionne plus que sur des sites avec https) - ce bouton centre automatiquement la carte et les données affichées autour de la position géographique du visiteur.
+
+Les shortcodes sont compatibles avec le plugin [Shortcodes Ultimate](https://srd.wordpress.org/plugins/shortcodes-ultimate/)
 
 ## Outils utiles
 
