@@ -12,15 +12,15 @@ Le plugin **WordPress-GeoJSON** sert à afficher des cartes de géolocalisations
 
 Plusieurs possibilités pour générer des données géographiques exploitables sur des cartes que ce plugin permet d'incruster dans des contenus WordPress:
 
-- Récupérer des fichiers au [format GeoJSON](https://fr.wikipedia.org/wiki/GeoJSON): dans ce cas il suffit ensuite de demander leur affichage sur une carte via le shortcode `[wpgeojson_map file="<url>"]` documenté ci-dessous, et tout fonctionnera tout seul. 
+- Récupérer des fichiers au [format GeoJSON](https://fr.wikipedia.org/wiki/GeoJSON): dans ce cas il suffit ensuite de demander leur affichage sur une carte via le shortcode `[wpgeojson_map file="<url>"]` documenté [ci-dessous](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki#shortcodes-disponibles), et tout fonctionnera tout seul. 
+
+- Générer une carte avec [l'outil libre uMap d'OpenStreetMap](https://umap.openstreetmap.fr/fr/), puis exporter les données au format GeoJSON. Il suffit ensuite de demander leur affichage sur une carte via le shortcode `[wpgeojson_map file="<url>"]` documenté [ci-dessous](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki#shortcodes-disponibles), et tout fonctionnera tout seul.
 
 - Récupérer des données déjà géocodées au format Excel ou CSV : il suffit alors de les enregistrer en CSV puis de les convertir en GeoJSON avec l'outil en ligne [ConvertCSV](http://www.convertcsv.com/csv-to-geojson.htm). Voir un [guide par étapes ici](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki/Pour-les-journalistes) (dans ce cas on démarre directement à l'étape 8).
 
 - Récupérer des données contenant des adresses, au format Excel ou CSV : il faut alors les enregistrer en CSV, en isolant si possible le code postal ou le code commune INSEE dans une colonne séparée, et l'adresse dans une autre colonne. Ensuite, utiliser le [géocodeur en ligne de la BAN](https://adresse.data.gouv.fr/csv/) ou encore l'[API de géocodage de la BAN](https://adresse.data.gouv.fr/api/) (la BAN est la Base d'Adresses Nationale en Open data). Voir un [guide complet par étapes ici](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki/Pour-les-journalistes).
 
 - Fusionner des données par villes ou par code postal avec les contours des communes (documentation à venir)
-
-- Générer une carte avec [l'outil uMap d'OpenStreetMap](https://umap.openstreetmap.fr/fr/), puis exporter les données au format GeoJSON. Il suffit ensuite de demander leur affichage sur une carte via le shortcode `[wpgeojson_map file="<url>"]` documenté ci-dessus, et tout fonctionnera tout seul.
 
 - [Guide de formatage des données, étape par étape, pour les journalistes](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki/Pour-les-journalistes).
 
