@@ -34,7 +34,7 @@ if( function_exists( 'get_field' ) && $google_maps_key = get_field( 'google_maps
 
 Plusieurs possibilités pour générer des données géographiques exploitables:
 
-- Récupérer des fichiers au format GeoJSON: dans ce cas il suffit ensuite de demander leur affichage sur une carte via le shortcode `[wpgeojson_map]` documenté ci-dessus, et tout fonctionnera tout seul. 
+- Récupérer des fichiers au format GeoJSON: dans ce cas il suffit ensuite de demander leur affichage sur une carte via le shortcode `[wpgeojson_map file="<url>"]` documenté ci-dessus, et tout fonctionnera tout seul. 
 
 - Récupérer des données déjà géocodées au format Excel ou CSV : il suffit alors de les enregistrer en CSV puis de les convertir en GeoJSON avec l'outil en ligne [ConvertCSV](http://www.convertcsv.com/csv-to-geojson.htm).
 
