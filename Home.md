@@ -18,6 +18,8 @@ Plusieurs possibilités pour générer des données géographiques exploitables 
 
 - Récupérer des fichiers au [format GeoJSON](https://fr.wikipedia.org/wiki/GeoJSON): dans ce cas il suffit ensuite de demander leur affichage sur une carte via le shortcode `[wpgeojson_map file="<url>"]` documenté [ci-dessous](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki#shortcodes-disponibles), et tout fonctionnera tout seul. 
 
+- Générer une carte avec [l'outil libre uMap d'OpenStreetMap](https://umap.openstreetmap.fr/fr/), puis copier/coller l'URL de la carte dans l'éditeur de WordPress. La carte sera automatiquement incrustée dans le contenu grâce à la fonction _"Embed"_ de WordPress.
+
 - Générer une carte avec [l'outil libre uMap d'OpenStreetMap](https://umap.openstreetmap.fr/fr/), puis exporter les données au format GeoJSON. Il suffit ensuite de demander leur affichage sur une carte via le shortcode `[wpgeojson_map file="<url>"]` documenté [ci-dessous](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki#shortcodes-disponibles), et tout fonctionnera tout seul.
 
 - Récupérer des données déjà géocodées au format Excel ou CSV : il suffit alors de les enregistrer en CSV puis de les convertir en GeoJSON avec l'outil en ligne [ConvertCSV](http://www.convertcsv.com/csv-to-geojson.htm). Voir un [guide par étapes ici](https://github.com/Celyan-SAS/WordPress-GEOjson/wiki/Pour-les-journalistes) (dans ce cas on démarre directement à l'étape 8).
