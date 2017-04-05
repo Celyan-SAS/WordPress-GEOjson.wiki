@@ -2,7 +2,7 @@ Ce guide résume en quelques points la démarche pour créer une carte à insér
 
 1 - Mettre les noms des colonnes **(sans espace ni accent ni apostrophe)** à la première ligne d'un tableau Excel contenant les données
 
-2 - Coder les informations avec du texte (ou des chiffres) dans les colonne du tableau, ne pas utiliser de couleurs couleurs
+2 - Coder les informations avec du texte (ou des chiffres) dans les colonne du tableau, ne pas utiliser de couleurs
 
 3 - Mettre les adresses à géocoder dans une colonne dédiée
 
