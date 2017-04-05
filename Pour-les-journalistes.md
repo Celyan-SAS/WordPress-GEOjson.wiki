@@ -1,6 +1,6 @@
 Ce guide résume en quelques points la démarche pour créer une carte à insérer dans un article:
 
-1 - Mettre les noms des colonnes (sans espace ni accent) à la première ligne d'un tableau Excel ocntenant les données
+1 - Mettre les noms des colonnes **(sans espace ni accent)** à la première ligne d'un tableau Excel contenant les données
 
 2 - Coder les informations avec du texte (ou des chiffres) dans les colonne du tableau, ne pas utiliser de couleurs couleurs
 
