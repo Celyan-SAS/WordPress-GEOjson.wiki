@@ -1,6 +1,6 @@
 Ce guide résume en quelques points la démarche pour créer une carte à insérer dans un article:
 
-1 - Mettre les noms des colonnes **(sans espace ni accent ni apostrophe)** à la première ligne d'un tableau Excel contenant les données
+1 - Mettre les noms des colonnes **(sans espace ni accent ni apostrophe ni ponctuation)** à la première ligne d'un tableau Excel contenant les données
 
 2 - Coder les informations avec du texte (ou des chiffres) dans les colonne du tableau, ne pas utiliser de couleurs
   - Option: si on veut indiquer une icône particulière pour les marqueurs (épingles sur la carte), il faut ajouter une colonne dont le titre est **iconUrl**, et pour chaque ligne de données indiquer dans cette colonne l'URL complet de l'image à afficher comme pictogramme du marqueur pour cette adresse. On peut appeler des images contenues dans la médiathèque WordPress par exemple.
