@@ -13,6 +13,7 @@ Ce shortcode permet d'afficher une carte géographique dans une contenu WordPres
 - `popup_fields="field1,field2,field3,..."` - liste de champs de données à récupérer et afficher dans la bulle d'info, séparés par des virgules
 - `field_names="no*|yes"` - afficher ou pas les noms des champs dans la bulle d'info
 - `load_points="yes*|no"` - faut-il essayer de charger dynamiquement (en ajax) une liste de points à afficher sur la carte?
+- `map_options="option1:valeur1,option2:valeur2,..."` - préciser des options de mise en forme de la carte. Voir les options disponibles [ici pour Leaflet](http://leafletjs.com/reference.html#map-dragging) et [ici pour Google Maps](https://developers.google.com/maps/documentation/javascript/reference?hl=fr). Plus d'informations et exemples [dans ce ticket](https://github.com/Celyan-SAS/WordPress-GEOjson/issues/3).
 
 * = valeur par défaut si rien n'est indiqué
 
